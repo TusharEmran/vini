@@ -1,0 +1,11 @@
+<svg viewBox="0 0 152 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M 12 34 L 20 6" stroke="#10B981" />
+    <path d="M 26 34 L 34 6" stroke="#6366F1" />
+    <path d="M 46 8 L 60 32 L 74 8" stroke="#0F172A" />
+    <path d="M 86 8 L 100 32 L 114 8" stroke="#0F172A" />
+    <path d="M 144 8 L 126 8 L 126 14" stroke="#0F172A" />
+    <path d="M 126 26 L 126 32 L 144 32" stroke="#0F172A" />
+    <path d="M 132 20 L 142 20" stroke="#10B981" />
+  </g>
+</svg>
